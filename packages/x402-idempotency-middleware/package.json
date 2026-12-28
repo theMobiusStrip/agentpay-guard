@@ -31,7 +31,7 @@
   },
   "homepage": "https://github.com/theMobiusStrip/agentpay-guard/tree/main/packages/x402-idempotency-middleware#readme",
   "author": "agentpay-guard contributors",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22"
   },

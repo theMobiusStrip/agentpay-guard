@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Changed the project license from MIT to [MITNC-1.0](LICENSE). Earlier
+  MIT releases retain their original terms.
+
 ## 2026-07-23
 
 ### `@themobiusstrip/agentpay-guard` 0.0.5
