@@ -77,3 +77,9 @@ of risking future-window undercount.
 SQLite supports one active proxy process per database. Independent SQLite
 connections serialize accounting, but process-local x402 lifecycle correlation
 still requires one proxy owner. Call `close()` after stopping traffic.
+
+## License
+
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 excludes Anthropic and the other parties it defines. Earlier
+versions released under MIT retain their original terms.

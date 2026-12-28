@@ -42,3 +42,9 @@ if (begin.kind === "proceed") {
 
 Framework-agnostic core; `spike/e2e/server.ts` shows it wired into an
 `@x402/express`-gated endpoint.
+
+## License
+
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 excludes Anthropic and the other parties it defines. Earlier
+versions released under MIT retain their original terms.

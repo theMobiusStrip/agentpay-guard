@@ -148,3 +148,9 @@ threat model:
 - `@themobiusstrip/agentpay-guard/sqlite` — restart-safe one-host store entry used by CLI
 - [`@themobiusstrip/x402-idempotency-middleware`](https://www.npmjs.com/package/@themobiusstrip/x402-idempotency-middleware) — replay defense for the merchant side
 - `examples/paid-site.ts` in the repo — an x402-gated merchant to test against locally
+
+## License
+
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 excludes Anthropic and the other parties it defines. Earlier
+versions released under MIT retain their original terms.

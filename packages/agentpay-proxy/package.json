@@ -37,7 +37,7 @@
   },
   "homepage": "https://github.com/theMobiusStrip/agentpay-guard/tree/main/packages/agentpay-proxy#readme",
   "author": "agentpay-guard contributors",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.13.0"
   },

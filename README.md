@@ -1,7 +1,7 @@
 # agentpay-guard
 
 [![CI](https://github.com/theMobiusStrip/agentpay-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/theMobiusStrip/agentpay-guard/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 ![Node ≥22.13](https://img.shields.io/badge/node-%E2%89%A522.13-brightgreen)
 [![npm agentpay-guard](https://img.shields.io/npm/v/@themobiusstrip/agentpay-guard?label=agentpay-guard&color=blueviolet)](https://www.npmjs.com/package/@themobiusstrip/agentpay-guard)
 
@@ -180,3 +180,9 @@ docs/reference/                        durable: threat model + attack taxonomy
 deps in core) plus the two worked examples — the *same* plugin guards a
 Claude-via-proxy agent and a raw-viem script. Framework adapters (LangChain, etc.)
 are **examples-only**, not shipped packages.
+
+## License
+
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 excludes Anthropic and the other parties it defines. Earlier
+versions released under MIT retain their original terms.
